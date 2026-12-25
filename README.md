@@ -5,7 +5,7 @@
 [![PyPI: argonmesh-mcp-guard](https://img.shields.io/pypi/v/argonmesh-mcp-guard?style=flat-square&color=2563eb)](https://pypi.org/project/argonmesh-mcp-guard/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-475569?style=flat-square)](LICENSE)
 [![Zero Runtime Deps](https://img.shields.io/badge/Runtime_Deps-0_(Pure_Python_Stdlib)-0f766e?style=flat-square)](docs/a2a-and-pqc.md#4-architecture-srcmcp_tool_guard)
-[![Tests: 247 Passing](https://img.shields.io/badge/Tests-247_Passing-16a34a?style=flat-square)](https://github.com/khoap1220-hue/mcp-tool-guard/actions/workflows/ci.yml)
+[![Tests: 247 Passing](https://img.shields.io/badge/Tests-247_Passing-16a34a?style=flat-square)](https://github.com/argonmesh/mcp-tool-guard/actions/workflows/ci.yml)
 [![MCP Security Index](https://img.shields.io/badge/MCP_Index-500_Repos_Studied-f59e0b?style=flat-square)](docs/mcp-500-empirical-security-study.md)
 
 **English** | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [Tiếng Việt](README.vi.md)
@@ -29,7 +29,7 @@ pip install argonmesh-mcp-guard
 mcp-tool-guard
 
 # Or install as an Agent Skill in Claude Code, Cursor, Windsurf, Codex & Gemini CLI
-npx skills@latest add khoap1220-hue/mcp-tool-guard
+npx skills@latest add argonmesh/mcp-tool-guard
 ```
 
 No API keys, no telemetry, no uploads — **0 bytes leave your machine**. Prefer checking a single snippet in your browser (client-side only)? [khoaphan.dev/mcp/](https://khoaphan.dev/mcp/)
@@ -99,13 +99,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: khoap1220-hue/mcp-tool-guard@v1
+      - uses: argonmesh/mcp-tool-guard@v1
 ```
 
 Writes a Markdown scorecard to `$GITHUB_STEP_SUMMARY`, scans lockfiles and MCP configs, and unlocks the verified badge:
 
 ```markdown
-[![MCP Guard: Verified](https://img.shields.io/badge/MCP_Guard-Verified-00c853?logo=shield&logoColor=white)](https://github.com/khoap1220-hue/mcp-tool-guard)
+[![MCP Guard: Verified](https://img.shields.io/badge/MCP_Guard-Verified-00c853?logo=shield&logoColor=white)](https://github.com/argonmesh/mcp-tool-guard)
 ```
 
 ---
